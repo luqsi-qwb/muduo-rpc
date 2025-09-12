@@ -3,6 +3,7 @@
 #include "user.pb.h"
 #include "mprpcapplication.h"
 
+//客户端
 //rpc方法的客户端的使用
 
 int main(int argc, char **argv){
