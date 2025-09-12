@@ -1,0 +1,50 @@
+# 编译生成的文件和目录
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.out
+
+# 构建目录
+build/
+*/build/
+cmake-build-*/
+
+# IDE相关文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git相关
+.git/
+
+# 编译数据库
+compile_commands.json
+
+# 日志文件
+*.log
+
+# 缓存文件和目录
+.cache/
+*/.cache/
+
+# CMake相关
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Ninja相关
+.ninja_deps
+.ninja_log
+build.ninja
+
+# 其他可能的临时文件
+*.tmp
+*.temp
+.DS_Store
