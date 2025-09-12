@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#一键生成文件
+
 # 进入Mrpc目录
 cd "$(dirname "$0")"
 
